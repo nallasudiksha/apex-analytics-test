@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Furnishings - Demo Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 65vh;
+            background: url('https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg') center/cover no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+            text-shadow: 0 3px 8px rgba(0,0,0,0.7);
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin: 0;
+            animation: fadeIn 1.3s ease-in-out;
+        }
+
+        /* Main Content Card */
+        .card {
+            max-width: 850px;
+            margin: -60px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            text-align: center;
+            animation: slideUp 1s ease;
+        }
+
+        .card p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        button {
+            margin-top: 20px;
+            background-color: #d35400;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background-color: #b84200;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes slideUp {
+            from {opacity: 0; transform: translateY(40px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Hero Banner -->
+    <div class="hero">
+        <h1>Apex Furnishings</h1>
+    </div>
+
+    <!-- Main Content Card -->
+    <div class="card">
+        <p>
+            Welcome to our official demo webpage for analytics testing.<br><br>
+            This site is created to help us test user interactions, validate GA4 tracking 
+            and understand visitor behaviour. Your interaction on this page helps us 
+            improve our digital marketing strategy and enhance customer experience.
+        </p>
+
+        <button onclick="alert('Thank you for exploring our demo page!')">Explore Now</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Apex Furnishings Pvt. Ltd. | Demo Analytics Page
+    </footer>
+
+</body>
+</html>
